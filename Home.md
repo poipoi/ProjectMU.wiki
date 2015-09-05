@@ -27,3 +27,7 @@
 ## テスト用Twitterアカウント
 * ID:projectNONE
 * pass:nonenonemumumu
+* Consumer Key (API Key):FS005UNJklNC2W51wHvw43rtl
+* Consumer Secret (API Secret):A6txfIlO5wedi5FcmqvkXxKswsm8MhZfHGVg6agwwSOLjD3GFS
+* Access Token:3460219339-a4p6mN92aJTQeq76HHaOTUaGWvollF8LB1iEupf
+* Access Token Secret:Iu94GSKS2z0uKi0acAydTbaFRxW0wbgblIK6CQdtoujCd
