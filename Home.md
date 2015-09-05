@@ -23,3 +23,7 @@
 * PC: Windows8.1
   * 開発環境：openFrameworks v0.8.4
 * Kinect v2
+
+## テスト用Twitterアカウント
+ID:projectNONE
+pass:nonenonemumumu
