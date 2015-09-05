@@ -25,5 +25,5 @@
 * Kinect v2
 
 ## テスト用Twitterアカウント
-ID:projectNONE
-pass:nonenonemumumu
+*ID:projectNONE
+*pass:nonenonemumumu
