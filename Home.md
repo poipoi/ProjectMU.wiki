@@ -20,8 +20,8 @@
 ### 体験フロー
 [[体験フロー]]
 
-### UI <-> BackEnd 間 API仕様
-[[UI BackEnd 間 API仕様]]
+### UI <-> BackEnd 間 API 仕様
+[[UI BackEnd 間 API 仕様]]
 
 ## 開発環境
 * PC: Windows8.1
