@@ -17,6 +17,7 @@
 * また、時間経過により血脈が途絶えた種にはそのことをSNS(twitterを想定)で告知することで、「無」を意識させるフック要素を用意する
 
 ## 体験フロー
+![](http://www.plantuml.com/plantuml/img/SoWkIImgAStDuU8goIp9ILK8pimj054bYIMf2hxvAQavND5QiGgwkdOAZviMFMvQyhYvyt7pwkTJTh-SkuYB2rCCgdJru-Q5ZvjNlbYuulcINGfM2lxUZvldF6xQ_xXvyxEkFKzsT8FqeYf2qVXiqhgdUpS2DK8Ok3L35O8qFv-zurbdzyl67S-wvi5rFbtNysHN6nSNYYH8zPDTIrwszWBLGSIukA02O9EsJdWsRmxSyI1VDdU3xTlpk6dxu-RbG9Sytze4CHXPBKGpI08Q6X3DGCSsBGFgUTpSyRHrwTEksI1jIAgm1ozGCyJOPpERNawR3BFG8JKl1HXZ0000)
 
 ## システム構成
 
